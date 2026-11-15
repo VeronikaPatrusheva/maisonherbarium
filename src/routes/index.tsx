@@ -1,7 +1,7 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Search } from "lucide-react";
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { LogoMark } from "@/components/maison/Logo";
 import { EmptySection } from "@/components/maison/Placeholder";
 import { CATEGORIES, COUNTRIES } from "@/data/brands";
@@ -128,9 +128,12 @@ function Index() {
           </div>
         </div>
 
-        <Button asChild variant="hairline" size="tall" className="mt-14">
-          <Link to="/archive">Enter the full archive</Link>
-        </Button>
+        <Link
+          to="/archive"
+          className={buttonVariants({ variant: "hairline", size: "tall", className: "mt-14" })}
+        >
+          Enter the full archive
+        </Link>
       </section>
 
       {/* Fresh releases */}

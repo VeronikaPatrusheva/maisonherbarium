@@ -15,8 +15,8 @@ describe("archive filters", () => {
   });
 
   it("filters by category", () => {
-    expect(names({ category: "Leather Goods" })).toEqual(["Gucci", "Hermès"]);
-    expect(names({ category: "Ready-to-Wear" })).toEqual([]);
+    expect(names({ category: "Perfume" })).toEqual(["Gucci", "Hermès", "Ralph Lauren"]);
+    expect(names({ category: "Jewellery" })).toEqual(["Gucci", "Hermès"]);
   });
 
   it("sorts alphabetically in both directions", () => {

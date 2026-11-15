@@ -1,19 +1,8 @@
 export type Country = "France" | "Italy" | "USA" | "United Kingdom" | "Japan";
-export type Category =
-  | "Fashion"
-  | "Ready-to-Wear"
-  | "Leather Goods"
-  | "Haute Couture"
-  | "Lifestyle";
+export type Category = "Perfume" | "Clothing" | "Cosmetics" | "Jewellery";
 
 export const COUNTRIES: Country[] = ["France", "Italy", "USA", "United Kingdom", "Japan"];
-export const CATEGORIES: Category[] = [
-  "Fashion",
-  "Ready-to-Wear",
-  "Leather Goods",
-  "Haute Couture",
-  "Lifestyle",
-];
+export const CATEGORIES: Category[] = ["Perfume", "Clothing", "Cosmetics", "Jewellery"];
 
 export type SortOrder = "az" | "za";
 
@@ -38,7 +27,7 @@ export const BRANDS: Brand[] = [
     monogram: "RL",
     country: "USA",
     city: "New York",
-    categories: ["Fashion", "Lifestyle"],
+    categories: ["Clothing", "Perfume"],
     founded: 1967,
     founder: "Ralph Lauren",
     creativeDirector: "Ralph Lauren",
@@ -54,7 +43,7 @@ export const BRANDS: Brand[] = [
     monogram: "G",
     country: "Italy",
     city: "Florence",
-    categories: ["Fashion", "Leather Goods"],
+    categories: ["Clothing", "Perfume", "Cosmetics", "Jewellery"],
     founded: 1921,
     founder: "Guccio Gucci",
     creativeDirector: "Demna",
@@ -70,7 +59,7 @@ export const BRANDS: Brand[] = [
     monogram: "H",
     country: "France",
     city: "Paris",
-    categories: ["Leather Goods", "Haute Couture"],
+    categories: ["Clothing", "Perfume", "Cosmetics", "Jewellery"],
     founded: 1837,
     founder: "Thierry Hermès",
     creativeDirector: "Pierre-Alexis Dumas (Artistic Director)",

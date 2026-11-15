@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Brand content lives as static typed data in `src/data/brands.ts` (no database for the MVP); filtering/sorting logic there is covered by `brands.test.ts`.
+- Archive filters (q, country, category, sort) live in URL search params so filtered views are linkable from the homepage.
+- Reusable styling primitives (`label-caps`, `eyebrow`, `plate`, `ornament-rule`) are `@utility` rules in `src/styles.css`; use them instead of ad hoc classes.

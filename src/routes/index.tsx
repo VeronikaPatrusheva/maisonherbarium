@@ -1,6 +1,6 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Search } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { LogoMark } from "@/components/maison/Logo";
 import { EmptySection } from "@/components/maison/Placeholder";
@@ -39,6 +39,16 @@ const chipClass =
 function Index() {
   const navigate = useNavigate();
   const [query, setQuery] = useState("");
+  const [placeholder, setPlaceholder] = useState("Search a house — Hermès, Gucci, Ralph Lauren…");
+
+  useEffect(() => {
+    const mql = window.matchMedia("(max-width: 767px)");
+    const update = () =>
+      setPlaceholder(mql.matches ? "Search a house" : "Search a house — Hermès, Gucci, Ralph Lauren…");
+    update();
+    mql.addEventListener("change", update);
+    return () => mql.removeEventListener("change", update);
+  }, []);
 
   return (
     <div className="mx-auto max-w-6xl px-6">
@@ -72,11 +82,11 @@ function Index() {
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search a house — Hermès, Gucci, Ralph Lauren…"
+            placeholder={placeholder}
             aria-label="Search brands"
-            className="flex-1 bg-transparent px-4 py-4 font-serif text-xl placeholder:text-muted-foreground/70 focus:outline-none"
+            className="min-w-0 flex-1 bg-transparent px-4 py-4 font-serif text-xl placeholder:text-muted-foreground/70 focus:outline-none"
           />
-          <Button type="submit" variant="sage" size="tall" className="my-2">
+          <Button type="submit" variant="sage" size="tall" className="my-2 shrink-0 px-4 sm:px-8">
             Search
           </Button>
         </form>

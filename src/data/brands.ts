@@ -18,6 +18,8 @@ export interface Brand {
   creativeDirector: string;
   epithet: string;
   history: string[];
+  /** Young houses of the new generation receive the "New Heritage" mark. */
+  newHeritage?: boolean;
 }
 
 export const BRANDS: Brand[] = [
@@ -116,6 +118,23 @@ export const BRANDS: Brand[] = [
       "Yves Saint Laurent and Pierre Bergé founded the house in Paris in 1961. Saint Laurent borrowed from the masculine wardrobe to liberate women's dress, and in 1966 Rive Gauche made couture spirit available in ready-to-wear.",
       "Its codes remain sharp and nocturnal: Le Smoking tuxedo, the safari jacket, the sheer blouse and the Cassandre monogram. Saint Laurent stands for a lean silhouette and an attitude of effortless, rebellious elegance.",
     ],
+  },
+  {
+    slug: "alo",
+    name: "Alo",
+    monogram: "ALO",
+    country: "USA",
+    city: "Los Angeles",
+    categories: ["Clothing"],
+    founded: 2007,
+    founder: "Danny Harris & Marco DeGeorge",
+    creativeDirector: "Danny Harris & Marco DeGeorge (Co-CEOs)",
+    epithet: "Mindful movement, dressed for the street.",
+    history: [
+      "Danny Harris and Marco DeGeorge founded Alo — short for Air, Land, Ocean — in Los Angeles in 2007, beginning with yoga apparel made to move from the studio into daily life. The house grew alongside the rise of wellness culture, dressing a generation that treats movement as a way of living.",
+      "Its codes are calm and considered: clean silhouettes, muted palettes and technical fabrics that blur the line between activewear and ready-to-wear. From yoga mats to its Alo Wellness Clubs, the house has built a complete world around mindful movement.",
+    ],
+    newHeritage: true,
   },
 ];
 

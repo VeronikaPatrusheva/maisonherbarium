@@ -76,6 +76,15 @@ function BrandDossier() {
 
         <div className="pt-24 text-center">
           <p className="label-caps text-muted-foreground">Dossier · {brand.categories.join(" / ")}</p>
+          {brand.newHeritage && (
+            <p className="mt-6">
+              <span className="label-caps inline-flex items-center gap-2 border border-accent/60 px-4 py-2 text-accent">
+                <span aria-hidden="true" className="text-[0.5rem]">◆</span>
+                New Heritage
+                <span aria-hidden="true" className="text-[0.5rem]">◆</span>
+              </span>
+            </p>
+          )}
           <h1 className="mt-4 text-6xl md:text-7xl">{brand.name}</h1>
           <p className="mt-4 font-serif text-2xl italic text-muted-foreground">{brand.epithet}</p>
         </div>

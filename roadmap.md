@@ -4,3 +4,4 @@
 - [x] Make the New Heritage badge smaller and subtler
 - [x] Add Cartier, Prada and Bvlgari using the same fields as the existing houses
 - [x] Add Miu Miu (New Heritage), Etro and Louis Vuitton using the same fields
+- [x] Add Chanel using the same fields

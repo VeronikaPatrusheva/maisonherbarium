@@ -233,6 +233,22 @@ export const BRANDS: Brand[] = [
       "From the trunk, the house extended its craft across ready-to-wear, fragrance, a full cosmetics line and fine jewellery. Its signature remains the trunk-maker's ethic — objects built to be used, to travel, to be repaired, and to outlive their owner.",
     ],
   },
+  {
+    slug: "chanel",
+    name: "Chanel",
+    monogram: "CC",
+    country: "France",
+    city: "Paris",
+    categories: ["Clothing", "Perfume", "Cosmetics", "Jewellery"],
+    founded: 1910,
+    founder: "Gabrielle ‘Coco’ Chanel",
+    creativeDirector: "Matthieu Blazy (Artistic Director)",
+    epithet: "Black, beige and the courage of the bare line.",
+    history: [
+      "Gabrielle ‘Coco’ Chanel opened a millinery shop in Paris in 1910 and soon moved her work to the Rue Cambon, where she began dressing women in soft jersey — a humble fabric until then used for men's undergarments — freed from corsets, lace and ornament. In 1921 she presented No. 5, the first fragrance built from abstract aldehydes rather than a single flower, and named only by number.",
+      "The house's codes were fixed in those decades and have been reinterpreted ever since: the tweed suit with its trim-less edges, the little black dress, the 2.55 flap bag, the two-tone shoe, the camellia and the strand of pearls. Still owned by the Wertheimer family, Chanel was turned into a global language of accessories and spectacle under Karl Lagerfeld from 1983, and since 2025 Matthieu Blazy has led the house back toward the quiet, practical elegance with which it began.",
+    ],
+  },
 ];
 
 export function getBrand(slug: string): Brand | undefined {

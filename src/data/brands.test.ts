@@ -5,13 +5,14 @@ const names = (filters: Parameters<typeof filterBrands>[1]) =>
   filterBrands(BRANDS, filters).map((b) => b.name);
 
 describe("archive filters", () => {
-  it("ships exactly the thirteen sample houses", () => {
+  it("ships exactly the fourteen sample houses", () => {
     expect(BRANDS.map((b) => b.name).sort()).toEqual([
       "Alo",
       "Armani",
       "Burberry",
       "Bvlgari",
       "Cartier",
+      "Chanel",
       "Etro",
       "Gucci",
       "Hermès",
@@ -38,6 +39,7 @@ describe("archive filters", () => {
     ]);
     expect(names({ country: "France" })).toEqual([
       "Cartier",
+      "Chanel",
       "Hermès",
       "Louis Vuitton",
       "Saint Laurent",
@@ -52,6 +54,7 @@ describe("archive filters", () => {
       "Burberry",
       "Bvlgari",
       "Cartier",
+      "Chanel",
       "Etro",
       "Gucci",
       "Hermès",
@@ -65,6 +68,7 @@ describe("archive filters", () => {
       "Alo",
       "Armani",
       "Burberry",
+      "Chanel",
       "Etro",
       "Gucci",
       "Hermès",
@@ -78,6 +82,7 @@ describe("archive filters", () => {
     expect(names({ category: "Clothing" })).not.toContain("Bvlgari");
     expect(names({ category: "Cosmetics" })).toEqual([
       "Armani",
+      "Chanel",
       "Gucci",
       "Hermès",
       "Louis Vuitton",
@@ -88,6 +93,7 @@ describe("archive filters", () => {
       "Armani",
       "Bvlgari",
       "Cartier",
+      "Chanel",
       "Gucci",
       "Hermès",
       "Louis Vuitton",
@@ -103,6 +109,7 @@ describe("archive filters", () => {
       "Burberry",
       "Bvlgari",
       "Cartier",
+      "Chanel",
       "Etro",
       "Gucci",
       "Hermès",

@@ -7,7 +7,7 @@ const navLinkClass =
 export function SiteHeader() {
   return (
     <header className="border-b border-border/80">
-      <div className="mx-auto grid max-w-6xl grid-cols-[1fr_auto] items-center gap-3 px-6 py-5 lg:grid-cols-3">
+      <div className="mx-auto grid max-w-6xl grid-cols-[1fr_auto] items-center px-6 py-5 md:grid-cols-3">
         <nav className="flex items-center gap-4 sm:gap-8" aria-label="Main navigation">
           <Link
             to="/"
@@ -38,7 +38,7 @@ export function SiteHeader() {
             MAISON HERBARIUM
           </span>
         </Link>
-        <p className="label-caps hidden text-right text-muted-foreground lg:block">
+        <p className="label-caps hidden text-right text-muted-foreground md:block">
           Est. MMXXVI
         </p>
       </div>

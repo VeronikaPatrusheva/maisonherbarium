@@ -16,7 +16,7 @@ export function ImagePlate({ className, label = "Image forthcoming" }: Placehold
 
 interface EmptySectionProps {
   eyebrow?: string;
-  title: string;
+  title: React.ReactNode;
   note?: string;
   className?: string;
   children?: React.ReactNode;

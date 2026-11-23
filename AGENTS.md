@@ -33,3 +33,4 @@ use the editor.
 - Brand content lives as static typed data in `src/data/brands.ts` (no database for the MVP); filtering/sorting logic there is covered by `brands.test.ts`.
 - Archive filters (q, country, category, sort) live in URL search params so filtered views are linkable from the homepage.
 - Reusable styling primitives (`label-caps`, `eyebrow`, `plate`, `ornament-rule`) are `@utility` rules in `src/styles.css`; use them instead of ad hoc classes.
+- Curated partner features live in typed static `src/data/editions.ts`, separate from archive houses; EditionCard uses external links rather than dossier navigation so sponsored entries never become archive records.

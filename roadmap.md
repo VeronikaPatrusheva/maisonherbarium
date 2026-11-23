@@ -5,3 +5,6 @@
 - [x] Add Cartier, Prada and Bvlgari using the same fields as the existing houses
 - [x] Add Miu Miu (New Heritage), Etro and Louis Vuitton using the same fields
 - [x] Add Chanel using the same fields
+- [x] Add Editions navigation and link the homepage Selected Editions heading
+- [x] Create The Conservatory with three mock external partner features
+- [x] Verify navigation, external links and mobile layout

@@ -146,11 +146,15 @@ function Index() {
         </Link>
       </section>
 
-      {/* Fresh releases */}
+      {/* Selected editions */}
       <EmptySection
         eyebrow="From the ateliers"
-        title="Fresh Releases"
-        note="New collections and notable releases from the houses will be catalogued here soon."
+        title={
+          <Link to="/editions" className="transition-colors duration-500 hover:text-accent">
+            Selected Editions
+          </Link>
+        }
+        note="New collections and notable releases from emerging houses."
       />
     </div>
   );

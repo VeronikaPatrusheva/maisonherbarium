@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ArchiveRouteImport } from './routes/archive'
+import { Route as EditionsRouteImport } from './routes/editions'
 import { Route as BrandsSlugRouteImport } from './routes/brands.$slug'
 
 const IndexRoute = IndexRouteImport.update({
@@ -23,6 +24,11 @@ const ArchiveRoute = ArchiveRouteImport.update({
   path: '/archive',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EditionsRoute = EditionsRouteImport.update({
+  id: '/editions',
+  path: '/editions',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BrandsSlugRoute = BrandsSlugRouteImport.update({
   id: '/brands/$slug',
   path: '/brands/$slug',
@@ -32,30 +38,34 @@ const BrandsSlugRoute = BrandsSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/archive': typeof ArchiveRoute
+  '/editions': typeof EditionsRoute
   '/brands/$slug': typeof BrandsSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/archive': typeof ArchiveRoute
+  '/editions': typeof EditionsRoute
   '/brands/$slug': typeof BrandsSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/archive': typeof ArchiveRoute
+  '/editions': typeof EditionsRoute
   '/brands/$slug': typeof BrandsSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/archive' | '/brands/$slug'
+  fullPaths: '/' | '/archive' | '/editions' | '/brands/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/archive' | '/brands/$slug'
-  id: '__root__' | '/' | '/archive' | '/brands/$slug'
+  to: '/' | '/archive' | '/editions' | '/brands/$slug'
+  id: '__root__' | '/' | '/archive' | '/editions' | '/brands/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ArchiveRoute: typeof ArchiveRoute
+  EditionsRoute: typeof EditionsRoute
   BrandsSlugRoute: typeof BrandsSlugRoute
 }
 
@@ -75,6 +85,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArchiveRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/editions': {
+      id: '/editions'
+      path: '/editions'
+      fullPath: '/editions'
+      preLoaderRoute: typeof EditionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/brands/$slug': {
       id: '/brands/$slug'
       path: '/brands/$slug'
@@ -88,6 +105,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ArchiveRoute: ArchiveRoute,
+  EditionsRoute: EditionsRoute,
   BrandsSlugRoute: BrandsSlugRoute,
 }
 export const routeTree = rootRouteImport

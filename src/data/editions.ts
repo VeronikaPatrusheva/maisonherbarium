@@ -10,21 +10,21 @@ export interface PartnerEdition {
 export const EDITIONS: readonly PartnerEdition[] = [
   {
     id: "atelier-serein",
-    name: "Name of brand",
+    name: "Brand name",
     country: "country",
     description: "Description goes here.",
     website: "https://example.com/?partner=atelier-serein",
   },
   {
     id: "studio-avel",
-    name: "Name of brand",
+    name: "Brand name",
     country: "country",
     description: "Description goes here.",
     website: "https://example.com/?partner=studio-avel",
   },
   {
     id: "forma-gioielli",
-    name: "Name of brand",
+    name: "Brand name",
     country: "country",
     description: "Description goes here.",
     website: "https://example.com/?partner=forma-gioielli",

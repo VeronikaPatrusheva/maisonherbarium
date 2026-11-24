@@ -8,3 +8,4 @@
 - [x] Add Editions navigation and link the homepage Selected Editions heading
 - [x] Create The Conservatory with three mock external partner features
 - [x] Verify navigation, external links and mobile layout
+- [x] Replace partner description placeholders with the requested partner-notes text

@@ -9,3 +9,4 @@
 - [x] Create The Conservatory with three mock external partner features
 - [x] Verify navigation, external links and mobile layout
 - [x] Replace partner description placeholders with the requested partner-notes text
+- [ ] Add Lacoste, Dior, U.S. Polo Assn and Dolce & Gabbana using the same fields

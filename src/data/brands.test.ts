@@ -5,7 +5,7 @@ const names = (filters: Parameters<typeof filterBrands>[1]) =>
   filterBrands(BRANDS, filters).map((b) => b.name);
 
 describe("archive filters", () => {
-  it("ships exactly the fourteen sample houses", () => {
+  it("ships exactly the eighteen sample houses", () => {
     expect(BRANDS.map((b) => b.name).sort()).toEqual([
       "Alo",
       "Armani",
@@ -13,14 +13,18 @@ describe("archive filters", () => {
       "Bvlgari",
       "Cartier",
       "Chanel",
+      "Dior",
+      "Dolce & Gabbana",
       "Etro",
       "Gucci",
       "Hermès",
+      "Lacoste",
       "Louis Vuitton",
       "Miu Miu",
       "Prada",
       "Ralph Lauren",
       "Saint Laurent",
+      "U.S. Polo Assn",
     ]);
   });
 
@@ -32,6 +36,7 @@ describe("archive filters", () => {
     expect(names({ country: "Italy" })).toEqual([
       "Armani",
       "Bvlgari",
+      "Dolce & Gabbana",
       "Etro",
       "Gucci",
       "Miu Miu",
@@ -40,12 +45,14 @@ describe("archive filters", () => {
     expect(names({ country: "France" })).toEqual([
       "Cartier",
       "Chanel",
+      "Dior",
       "Hermès",
+      "Lacoste",
       "Louis Vuitton",
       "Saint Laurent",
     ]);
     expect(names({ country: "United Kingdom" })).toEqual(["Burberry"]);
-    expect(names({ country: "USA" })).toEqual(["Alo", "Ralph Lauren"]);
+    expect(names({ country: "USA" })).toEqual(["Alo", "Ralph Lauren", "U.S. Polo Assn"]);
   });
 
   it("filters by category", () => {
@@ -55,34 +62,45 @@ describe("archive filters", () => {
       "Bvlgari",
       "Cartier",
       "Chanel",
+      "Dior",
+      "Dolce & Gabbana",
       "Etro",
       "Gucci",
       "Hermès",
+      "Lacoste",
       "Louis Vuitton",
       "Miu Miu",
       "Prada",
       "Ralph Lauren",
       "Saint Laurent",
+      "U.S. Polo Assn",
     ]);
+    expect(names({ category: "Perfume" })).not.toContain("Alo");
     expect(names({ category: "Clothing" })).toEqual([
       "Alo",
       "Armani",
       "Burberry",
       "Chanel",
+      "Dior",
+      "Dolce & Gabbana",
       "Etro",
       "Gucci",
       "Hermès",
+      "Lacoste",
       "Louis Vuitton",
       "Miu Miu",
       "Prada",
       "Ralph Lauren",
       "Saint Laurent",
+      "U.S. Polo Assn",
     ]);
     expect(names({ category: "Clothing" })).not.toContain("Cartier");
     expect(names({ category: "Clothing" })).not.toContain("Bvlgari");
     expect(names({ category: "Cosmetics" })).toEqual([
       "Armani",
       "Chanel",
+      "Dior",
+      "Dolce & Gabbana",
       "Gucci",
       "Hermès",
       "Louis Vuitton",
@@ -94,6 +112,8 @@ describe("archive filters", () => {
       "Bvlgari",
       "Cartier",
       "Chanel",
+      "Dior",
+      "Dolce & Gabbana",
       "Gucci",
       "Hermès",
       "Louis Vuitton",
@@ -110,19 +130,26 @@ describe("archive filters", () => {
       "Bvlgari",
       "Cartier",
       "Chanel",
+      "Dior",
+      "Dolce & Gabbana",
       "Etro",
       "Gucci",
       "Hermès",
+      "Lacoste",
       "Louis Vuitton",
       "Miu Miu",
       "Prada",
       "Ralph Lauren",
       "Saint Laurent",
+      "U.S. Polo Assn",
     ]);
-    expect(names({ sort: "za" })[0]).toBe("Saint Laurent");
+    expect(names({ sort: "za" })[0]).toBe("U.S. Polo Assn");
   });
 
   it("search ignores accents and case", () => {
     expect(names({ q: "hermes" })).toEqual(["Hermès"]);
+    expect(names({ q: "dolce" })).toEqual(["Dolce & Gabbana"]);
+    expect(names({ q: "polo" })).toEqual(["U.S. Polo Assn"]);
+    expect(names({ q: "ralph" })).toEqual(["Ralph Lauren"]);
   });
 });

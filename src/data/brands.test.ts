@@ -5,7 +5,7 @@ const names = (filters: Parameters<typeof filterBrands>[1]) =>
   filterBrands(BRANDS, filters).map((b) => b.name);
 
 describe("archive filters", () => {
-  it("ships exactly the eighteen sample houses", () => {
+  it("ships exactly the nineteen sample houses", () => {
     expect(BRANDS.map((b) => b.name).sort()).toEqual([
       "Alo",
       "Armani",
@@ -25,6 +25,7 @@ describe("archive filters", () => {
       "Ralph Lauren",
       "Saint Laurent",
       "U.S. Polo Assn",
+      "Versace",
     ]);
   });
 
@@ -41,6 +42,7 @@ describe("archive filters", () => {
       "Gucci",
       "Miu Miu",
       "Prada",
+      "Versace",
     ]);
     expect(names({ country: "France" })).toEqual([
       "Cartier",
@@ -74,6 +76,7 @@ describe("archive filters", () => {
       "Ralph Lauren",
       "Saint Laurent",
       "U.S. Polo Assn",
+      "Versace",
     ]);
     expect(names({ category: "Perfume" })).not.toContain("Alo");
     expect(names({ category: "Clothing" })).toEqual([
@@ -93,6 +96,7 @@ describe("archive filters", () => {
       "Ralph Lauren",
       "Saint Laurent",
       "U.S. Polo Assn",
+      "Versace",
     ]);
     expect(names({ category: "Clothing" })).not.toContain("Cartier");
     expect(names({ category: "Clothing" })).not.toContain("Bvlgari");
@@ -119,6 +123,7 @@ describe("archive filters", () => {
       "Louis Vuitton",
       "Prada",
       "Saint Laurent",
+      "Versace",
     ]);
   });
 
@@ -142,8 +147,9 @@ describe("archive filters", () => {
       "Ralph Lauren",
       "Saint Laurent",
       "U.S. Polo Assn",
+      "Versace",
     ]);
-    expect(names({ sort: "za" })[0]).toBe("U.S. Polo Assn");
+    expect(names({ sort: "za" })[0]).toBe("Versace");
   });
 
   it("search ignores accents and case", () => {
@@ -151,5 +157,6 @@ describe("archive filters", () => {
     expect(names({ q: "dolce" })).toEqual(["Dolce & Gabbana"]);
     expect(names({ q: "polo" })).toEqual(["U.S. Polo Assn"]);
     expect(names({ q: "ralph" })).toEqual(["Ralph Lauren"]);
+    expect(names({ q: "versace" })).toEqual(["Versace"]);
   });
 });

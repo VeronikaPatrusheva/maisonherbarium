@@ -313,6 +313,22 @@ export const BRANDS: Brand[] = [
       "Its codes remain unmistakable: the corseted hourglass jacket, the micro-print, the rose and the leopard, the black lace and the Sicilian cart gold, in campaigns alternately devotional and provocative. The house extends from ready-to-wear and Alta Moda couture to fragrance, makeup and fine jewellery; in 2026 Stefano Gabbana stepped down as chairman while continuing as co-creative director with Domenico Dolce.",
     ],
   },
+  {
+    slug: "versace",
+    name: "Versace",
+    monogram: "V",
+    country: "Italy",
+    city: "Milan",
+    categories: ["Clothing", "Perfume", "Jewellery"],
+    founded: 1978,
+    founder: "Gianni Versace",
+    creativeDirector: "Pieter Mulier (Chief Creative Officer)",
+    epithet: "Baroque gold, worn at full volume.",
+    history: [
+      "Gianni Versace founded the house in Milan in 1978, showing his first women's collection in March of that year — a study in leather that announced a new kind of glamour. Trained in his mother's tailor shop in Reggio Calabria, he brought Magna Graecia into fashion: the Medusa head of Greek myth became the house's emblem, with the Greca border and the Baroque print beside it.",
+      "After his death in 1997 his sister Donatella held the creative vision for nearly three decades, making Versace a house of pop culture as much as of tailoring — the safety-pin dress, the gold chain, the Eros and Bright Crystal fragrances. Since December 2025 the brand belongs to the Prada Group, and from July 2026 Pieter Mulier leads it as Chief Creative Officer, while Donatella Versace remains the house's brand ambassador.",
+    ],
+  },
 ];
 
 export function getBrand(slug: string): Brand | undefined {

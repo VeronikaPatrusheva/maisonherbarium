@@ -12,4 +12,4 @@
 - [x] Add Lacoste, Dior, U.S. Polo Assn and Dolce & Gabbana using the same fields
 - [x] Add Versace using the same fields
 - [x] Add a back-to-top arrow on the homepage
-- [ ] Extend the back-to-top arrow to every page once the homepage version is confirmed
+- [x] Extend the back-to-top arrow to every page on desktop and tablet; mobile left untouched

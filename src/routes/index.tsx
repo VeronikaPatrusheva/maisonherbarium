@@ -2,7 +2,6 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Search } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Button, buttonVariants } from "@/components/ui/button";
-import { BackToTop } from "@/components/maison/BackToTop";
 import { LogoMark } from "@/components/maison/Logo";
 import { EmptySection } from "@/components/maison/Placeholder";
 import { CATEGORIES, COUNTRIES } from "@/data/brands";
@@ -157,8 +156,6 @@ function Index() {
         }
         note="New collections and notable releases from emerging houses."
       />
-
-      <BackToTop />
     </div>
   );
 }

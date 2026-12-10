@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { BackToTop } from "../components/maison/BackToTop";
 import { SiteFooter, SiteHeader } from "../components/maison/SiteChrome";
 
 function NotFoundComponent() {
@@ -142,6 +143,7 @@ function RootComponent() {
           <Outlet />
         </main>
         <SiteFooter />
+        <BackToTop />
       </div>
     </QueryClientProvider>
   );

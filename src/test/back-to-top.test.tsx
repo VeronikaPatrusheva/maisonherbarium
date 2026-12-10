@@ -16,12 +16,16 @@ describe("Back to top", () => {
     vi.restoreAllMocks();
   });
 
-  it("stays out of the reader's way until the reader has scrolled past the first screen", () => {
+  it("stays out of the reader's way until the reader has scrolled past 450px", () => {
     setScroll(0);
     render(<BackToTop />);
     expect(screen.queryByRole("button", { name: TAB_NAME })).toBeNull();
 
-    setScroll(window.innerHeight * 0.75 + 1);
+    setScroll(450);
+    fireEvent.scroll(window);
+    expect(screen.queryByRole("button", { name: TAB_NAME })).toBeNull();
+
+    setScroll(451);
     fireEvent.scroll(window);
     expect(visibleTab()).toHaveAttribute("tabindex", "0");
 

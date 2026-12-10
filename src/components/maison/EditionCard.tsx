@@ -9,7 +9,7 @@ export function EditionCard({ edition }: { edition: PartnerEdition }) {
       rel="noopener noreferrer"
       className="group block h-full bg-card p-5 shadow-plate transition-transform duration-700 hover:-translate-y-1 motion-reduce:transform-none motion-reduce:transition-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
     >
-      <ImagePlate className="aspect-[4/5]" label="" />
+      <ImagePlate className="aspect-[4/5]" label="Paid Advertisement" />
       <div className="pt-6 pb-2 text-center">
         <p className="label-caps text-muted-foreground">Partner Feature</p>
         <h2 className="mt-3 text-3xl transition-colors duration-500 group-hover:text-accent">

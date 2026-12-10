@@ -36,12 +36,11 @@ export function BackToTop() {
       aria-hidden={!show}
       tabIndex={show ? 0 : -1}
       className={cn(
-        "fixed bottom-6 right-5 z-40 flex size-12 flex-col items-center justify-center gap-1 border border-primary/25 bg-card/95 text-primary shadow-plate backdrop-blur-sm transition-all duration-500 hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring sm:bottom-8 sm:right-8",
+        "fixed bottom-6 right-5 z-40 flex size-12 items-center justify-center border border-primary/25 bg-card/95 text-primary shadow-plate backdrop-blur-sm transition-all duration-500 hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring sm:bottom-8 sm:right-8",
         show ? "visible translate-y-0 opacity-100" : "invisible translate-y-3 opacity-0",
       )}
     >
       <ArrowUp className="size-4" aria-hidden="true" />
-      <span className="label-caps text-[0.5rem] leading-none">Top</span>
     </button>
   );
 }
